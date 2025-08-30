@@ -716,6 +716,7 @@ CpuHotplugEntry (
   UINTN       Size;
   UINTN       SizeSel;
 
+  DEBUG ((DEBUG_INFO, "[User] %a() EntryPoint\n", __FUNCTION));
   //
   // This module should only be included when SMM support is required.
   //
